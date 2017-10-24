@@ -9,11 +9,11 @@ Sander Roosingh, Kyle (...), Timo Leemans (10785612)
 Links to slides of all points
 
 1. [The Search Engine](https://github.com/Roas/elasticSearchApp/wiki/The-Search-Engine)
-2. [Advanced Search](url)
-3. [Wordcloud](url)
-4. [Timeline and Hits](url)
-5. [Faceted Search](url)
-6. [Evaluation](url)
+2. [Advanced Search](https://github.com/Roas/elasticSearchApp/wiki/Advanced-Search)
+3. [Wordcloud](https://github.com/Roas/elasticSearchApp/wiki/Wordcloud)
+4. [Timeline and Hits](https://github.com/Roas/elasticSearchApp/wiki/Timeline-and-Hits)
+5. [Faceted Search](https://github.com/Roas/elasticSearchApp/wiki/Faceted-Search)
+6. [Evaluation](https://github.com/Roas/elasticSearchApp/wiki/Evaluation)
 
 _During grading, you will receive points for each of the points. So make it crystal clear where they are adressed in your wiki. Use one page per point._
 
