@@ -8,7 +8,7 @@ Sander Roosingh, Kyle (...), Timo Leemans (10785612)
 
 Links to slides of all points
 
-1. [The Search Engine](url)
+1. [The Search Engine](https://github.com/Roas/elasticSearchApp/wiki/The-Search-Engine)
 2. [Advanced Search](url)
 3. [Wordcloud](url)
 4. [Timeline and Hits](url)
