@@ -1,8 +1,10 @@
 Welcome to the elasticSearchApp wiki!
 
 This page should contain: 
-- The names and student numbers of the project members
-Sander Roosingh, Kyle (...), Timo Leemans (10785612)
+The names and student numbers of the project members
+- Sander Roosingh **(stud nr)**
+- Kyle **(surname) (stud nr)** 
+- Timo Leemans (10785612)
 
 **Menu / Table of content**
 
