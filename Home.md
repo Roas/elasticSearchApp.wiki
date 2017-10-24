@@ -1,12 +1,12 @@
-Welcome to the elasticSearchApp wiki!
+## Welcome to the elasticSearchApp wiki!
 
-This page should contain: 
-The names and student numbers of the project members
+***
+
 - Sander Roosingh **(stud nr)**
 - Kyle **(surname) (stud nr)** 
 - Timo Leemans (10785612)
 
-**Menu / Table of content**
+### Menu / Table of content
 
 Links to all points
 
@@ -17,6 +17,6 @@ Links to all points
 5. [Faceted Search](https://github.com/Roas/elasticSearchApp/wiki/Faceted-Search)
 6. [Evaluation](https://github.com/Roas/elasticSearchApp/wiki/Evaluation)
 
-Link to powerpoint
+### Link to powerpoint
 
 [Powerpoint](https://github.com/Roas/elasticSearchApp/wiki/Powerpoint)
