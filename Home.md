@@ -8,7 +8,7 @@ Sander Roosingh, Kyle (...), Timo Leemans (10785612)
 
 Links to slides of all points
 
-1. The Search Engine
+1. [The Search Engine](localhost:8080)
 2. Advanced Search
 3. Wordcloud
 4. Timeline and Hits
