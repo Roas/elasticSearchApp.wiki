@@ -2,8 +2,8 @@
 
 ***
 
-- Sander Roosingh **(11983957)**
-- Kyle **(surname) (stud nr)** 
+- Sander Roosingh (11983957)
+- Kyle Molenaar **(stud nr)** 
 - Timo Leemans (10785612)
 
 ### Menu / Table of content
