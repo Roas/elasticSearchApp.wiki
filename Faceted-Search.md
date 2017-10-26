@@ -22,5 +22,7 @@ This would be very exhausting. We therefore constrained our facet search to simp
 The example is shown below: 
 [[images/facetsearch.png]]
 
+[[images/logo.png]]
+
 4.    Clickable links to a live working demo are highly appreciated.
     </ul>
