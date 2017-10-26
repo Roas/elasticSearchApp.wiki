@@ -11,3 +11,5 @@ We had a little trouble figuring out how we had to do the boolean search in a pr
 3.    An evaluation of the quality of your work in 3-4 sentences.
 
 We think from a software engineering perspective that we could have done a better job on the result() function. Now the function is very static and long. When we started we tried to only edit the 'must' part of the query to keep the code short and clean. This kept not working and annoying us which is why we in the end chose to do it in a way which works for sure.
+
+[Back to Homepage](https://github.com/Roas/elasticSearchApp/wiki)
