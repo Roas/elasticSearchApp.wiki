@@ -12,6 +12,8 @@ With Laravel as framework and PHP we created a local server with the search engi
 
 **What does not work (very well)?** #REDIRECT uitleggen. Furthermore, there are many regular expressions in the text, such as brackets, that indicate links or highlighting. We did not find out how to eliminate this problem. 
 
+Eduard Douwes Dekker <- deze heeft een vreemde uitkomst bij 'normal' en 'advanced' search 
+
 3.    An evaluation of the quality of your work in 3-4 sentences.
     </ol></li>
 Lijkt een beetje op vraag 2, denk dat we vraag 2 en 3 een beetje kunnen mixen. 
