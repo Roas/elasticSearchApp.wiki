@@ -12,3 +12,37 @@ We had a lot of trouble doing this one and in the end we did unfortunately not s
 
 4.    Clickable links to a live working demo are highly appreciated.
     </ul>
+
+array:5 [▼
+  "took" => 3
+  "timed_out" => false
+  "_shards" => array:5 [▼
+    "total" => 10
+    "successful" => 5
+    "skipped" => 0
+    "failed" => 5
+    "failures" => array:1 [▼
+      0 => array:4 [▼
+        "shard" => 0
+        "index" => "wikipedia"
+        "node" => "1jwN_SyeTH2DwhsKlHT6EQ"
+        "reason" => array:2 [▼
+          "type" => "illegal_argument_exception"
+          "reason" => "Fielddata is disabled on text fields by default. Set fielddata=true on [text] in order to load fielddata in memory by uninverting the inverted index. Note that  ▶"
+        ]
+      ]
+    ]
+  ]
+  "hits" => array:3 [▼
+    "total" => 0
+    "max_score" => null
+    "hits" => []
+  ]
+  "aggregations" => array:1 [▼
+    "tagcloud" => array:3 [▼
+      "doc_count_error_upper_bound" => 0
+      "sum_other_doc_count" => 0
+      "buckets" => []
+    ]
+  ]
+]
