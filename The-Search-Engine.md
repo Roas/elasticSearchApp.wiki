@@ -9,7 +9,7 @@ With Laravel as framework and PHP we created a local server with the search engi
 
 **What works?** It returns 10 documents and gives three lines of text (changing the last word of the third line in '...' to indicate that there is more text to be viewed once you click on the link). The retrieved documents seem to be quit precise to suit the information need. It also returns a vast amount of documents within a few milliseconds. 
 
-**What does not work (very well)?** #REDIRECT uitleggen. Furthermore, there are many regular expressions in the text, such as brackets, that indicate links or highlighting. As we were ignorant to the format that was returned, we did not know how to normalize the text.  
+**What does not work (very well)?** #REDIRECT uitleggen. Furthermore, there are many regular expressions in the text, such as brackets, that indicate links or highlighting. We did not find out how to eliminate this problem. 
 
 3.    An evaluation of the quality of your work in 3-4 sentences.
     </ol></li>
