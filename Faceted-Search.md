@@ -19,11 +19,8 @@ Categorie:Nederlands schrijver
 
 This would be very exhausting. We therefore constrained our facet search to simply showing below the text all the categories that covered by the particular item.  
 
+The example is shown below: 
 [[images/facetsearch.png]]
-2.    Examples of what works, and what does not work (very well).
-
-3.    An evaluation of the quality of your work in 3-4 sentences.
-    </ol></li>
 
 4.    Clickable links to a live working demo are highly appreciated.
     </ul>
