@@ -22,3 +22,5 @@ Lijkt een beetje op vraag 2, denk dat we vraag 2 en 3 een beetje kunnen mixen.
 
 4.    Clickable links to a live working demo are highly appreciated.
     </ul>[wikidumps](localhost:8080)
+
+[Back to Homepage](https://github.com/Roas/elasticSearchApp/wiki)
