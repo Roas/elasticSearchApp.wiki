@@ -1,4 +1,4 @@
-[[images/logo_search_advanced]]
+[[images/logo_search_advanced.png]]
 
 Advanced search. Let a user be able to search in several fields, also in several fields simultaneously. Queries like "return articles with a title about XXX and which are about YYY in the period ZZZ" should be possible. 
 
