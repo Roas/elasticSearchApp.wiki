@@ -7,12 +7,17 @@ The page for each point should contain, all rather briefly,
 
 This is a tricky one. The wikidumps database consists of 2.8 million items that all have multiple (and very specific!) categories under which they are classified. For example the item about Emma van Waldeck-Pyrmont there are already 4 Categories:  
 
-Categorie:Huis Waldeck  
-Categorie:Partner van de koning der Nederlanden  
-Categorie:Partner van de groothertog van Luxemburg  
-Categorie:Nederlands persoon in de 19e eeuw|Waldeck  
+Categorie:Ambtenaar in Nederlands-Indië  
+Categorie:Auteur in het publiek domein  
+Categorie:Multatuli|   
+Categorie:Nederlands-Indische literatuur  
+Categorie:Nederlands atheïst  
+Categorie:Nederlands cultuurcriticus  
+Categorie:Nederlands feminist  
+Categorie:Nederlands persoon in de 19e eeuw  
+Categorie:Nederlands schrijver  
 
-This would be very exhausting. We therefore constrained our facet search to simply (kijken of dit lukt...)  
+This would be very exhausting. We therefore constrained our facet search to simply showing below the text all the categories that covered by the particular item.  
 2.    Examples of what works, and what does not work (very well).
 
 3.    An evaluation of the quality of your work in 3-4 sentences.
