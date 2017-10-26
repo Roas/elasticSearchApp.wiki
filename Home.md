@@ -19,4 +19,4 @@ Links to all points
 
 ### Link to powerpoint
 
-[Powerpoint](https://github.com/Roas/elasticSearchApp/wiki/Powerpoint)
+[Powerpoint](https://docs.google.com/presentation/d/1ZZfixANY-Fq7Yg2EIhxadcXUKKcyZ4_yeYiuTlyTfV4/edit?usp=sharing)
