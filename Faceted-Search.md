@@ -5,7 +5,7 @@ The page for each point should contain, all rather briefly,
 
 1.    What you did and why you choose to do it in your special way.  
 
-This is a tricky one. The wikidumps database consists of 2.8 million items that all have multiple (and very specific!) categories under which they are classified. For example the item about Emma van Waldeck-Pyrmont there are already 4 Categories:  
+This is a tricky one. The wikidumps database consists of 2.8 million items that all have multiple (and very specific!) categories under which they are classified. For example the item about Eduard Douwes Dekker there are already 9 Categories:  
 
 Categorie:Ambtenaar in Nederlands-Indië  
 Categorie:Auteur in het publiek domein  
