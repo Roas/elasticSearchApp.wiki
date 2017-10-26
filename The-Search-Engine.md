@@ -1,3 +1,5 @@
+[[images/logo_search.png]]
+
 Search as we know it from Google. Give a result page (SERP), with links to the documents and some description of each hit (-> This will be shown during the presentation on a local host)
 
 1.    What you did and why you choose to do it in your special way.
