@@ -4,3 +4,4 @@ We did not use a very special way of doing this part of the exercise. We already
 
 **3 examples to show how it worked. Maybe a 'very common one word query', a 'rare one word query' and a 'long query' to show the differences in hits over time.** 
 
+[Back to Homepage](https://github.com/Roas/elasticSearchApp/wiki)
