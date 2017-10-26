@@ -10,17 +10,8 @@ With Laravel as framework and PHP we created a local server with the search engi
 
 2.    Examples of what works, and what does not work (very well).
 
-**What works?** It returns 10 documents and gives three lines of text (changing the last word of the third line in '...' to indicate that there is more text to be viewed once you click on the link). The retrieved documents seem to be quit precise to suit the information need. It also returns a vast amount of documents within a few milliseconds. 
+**What works?** It returns 10 documents and gives three lines of text (changing the last word of the third line in '...' to indicate that there is more text to be viewed once you click on the link). The retrieved documents seem to be quit precise to suit the information need. It also returns a vast amount of documents within a few milliseconds. Furthermore we have added the categories below the topic that is retrieved such that the use can decide better if the document has the content that s/he desires. 
 
-**What does not work (very well)?** #REDIRECT uitleggen. Furthermore, there are many regular expressions in the text, such as brackets, that indicate links or highlighting. We did not find out how to eliminate this problem. 
-
-Eduard Douwes Dekker <- deze heeft een vreemde uitkomst bij 'normal' en 'advanced' search 
-
-3.    An evaluation of the quality of your work in 3-4 sentences.
-    </ol></li>
-Lijkt een beetje op vraag 2, denk dat we vraag 2 en 3 een beetje kunnen mixen. 
-
-4.    Clickable links to a live working demo are highly appreciated.
-    </ul>[wikidumps](localhost:8080)
+**What does not work (very well)?** #REDIRECT uitleggen. Furthermore, there are many regular expressions in the text, such as brackets, that indicate links or highlighting. We did not find out how to eliminate this problem. We also did not manage to get the term_vectors (however this is more an issue if we want to generate a **word cloud**
 
 [Back to Homepage](https://github.com/Roas/elasticSearchApp/wiki)
