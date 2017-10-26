@@ -2,6 +2,8 @@
 
 ***
 
+[[images/logo.png]]
+
 - Sander Roosingh (11983957)
 - Kyle Molenaar (10779027) 
 - Timo Leemans (10785612)
