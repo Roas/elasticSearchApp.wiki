@@ -18,10 +18,9 @@ Categorie:Nederlands persoon in de 19e eeuw
 Categorie:Nederlands schrijver  
 
 This would be very exhausting. We therefore constrained our facet search to simply showing below the text all the categories that covered by the particular item.  
-2.    Examples of what works, and what does not work (very well).
 
-3.    An evaluation of the quality of your work in 3-4 sentences.
-    </ol></li>
+The example is shown below: 
+[[images/facetsearch.png]]
 
 4.    Clickable links to a live working demo are highly appreciated.
     </ul>
