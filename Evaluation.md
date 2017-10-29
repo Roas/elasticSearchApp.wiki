@@ -49,6 +49,6 @@ Also plot the P@10 (for both judges) for each query, showing differences in hard
 
 [[images/plot.png]]
 
-As can be seen in the plot there are some queries that are quit naturally and both judges had very little difficulty in finding the right article suiting their information need. The query '_donald geluk_' was particularly hard since five of the retrieved articles were about a pocket edition of the donald duck in which Guus Geluk was indeed mentioned and described. As it was (partly) relevant but not convincingly, there was some misunderstanding between the judges and to what extend it was relevant or not.. 
+As can be seen in the plot there are some queries that are quit naturally and both judges had very little difficulty in finding the right article suiting their information need. The query '_donald geluk_' was particularly hard since five of the retrieved articles were about a pocket edition of the donald duck in which Guus Geluk was indeed mentioned and described. As it was (partly) relevant but not convincingly, there was some misunderstanding between the judges and to what extend it was relevant or not.. However with query 2 about 'Kunst groep Karel Appel' with which we referred to the CoBrA group, the retrieved articles were very specific about the cobra group itself, or not at all. 
 
 [Back to Homepage](https://github.com/Roas/elasticSearchApp/wiki)
