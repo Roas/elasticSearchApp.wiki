@@ -22,5 +22,10 @@ This would be very exhausting. We therefore constrained our facet search to simp
 The example is shown below: 
 [[images/facetsearch.png]]
 
-4.    Clickable links to a live working demo are highly appreciated.
-    </ul>
+**However** we managed to get the facetedsearch working! Only just with a small amount of categories, namely: 
+LIST OF CATEGORIES
+
+This allowed us to search within the retrieved results of a given query to files listed in the particular categories. 
+PICTURE
+
+[Back to Homepage](https://github.com/Roas/elasticSearchApp/wiki)

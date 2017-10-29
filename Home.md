@@ -12,7 +12,7 @@
 
 Links to all points
 
-1. [The Search Engine](https://github.com/Roas/elasticSearchApp/wiki/The-Search-Engine)
+1. [The Search Engine](https://github.com/Roas/elasticSearchApp/wiki/The-Search-Engine) 
 2. [Advanced Search](https://github.com/Roas/elasticSearchApp/wiki/Advanced-Search)
 3. [Wordcloud](https://github.com/Roas/elasticSearchApp/wiki/Wordcloud)
 4. [Timeline and Hits](https://github.com/Roas/elasticSearchApp/wiki/Timeline-and-Hits)

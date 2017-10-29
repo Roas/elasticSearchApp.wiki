@@ -1,44 +1,55 @@
-Evaluate your results Let 2 persons assess the relevancy of the top 10 documents for 5 different queries. Compute Cohen's kappa. Determine the average precision at 10 for your system based on these 5 queries, and the two relevance assesments. Also plot the P@10 (for both judges) for each query, showing differences in hard and easy queries.
-Describe clearly how you solved differences in judgements.
-Create your queries in the following format:
+Queries: 
 
-<topic number="6"  >
-    <query>kcs</query>
-    <description>Find information on the Kansas City Southern railroad.
-    </description>
+1. Wet massa energie (opzoek naar einstein en deze wet)  
+2. Kunst groep Karel Appel (opzoek naar de cobra groep)  
+3. Donald geluk (opzoek naar geluksvogel in de donald duck verhalen (guus geluk))  
+4. Columbus schip (opzoek naar columbus en de schepen waar hij op gevaren heeft)  
+5. Nederlandse clubs (opzoek naar nederlandse voetbal clubs)   
 
+[Results](https://drive.google.com/open?id=1SWApAFdgJp8JrWu9ErEvs1QGTtpiAuKe_9Rmg4Rn8Ck)
 
-</topic>
+Scores: 
 
-<topic number="16"  >
-    <query>arizona game and fish</query>
-    <description>I'm looking for information about fishing and hunting
-    in Arizona.
-    </description>
-</topic>
-</pre>
-    So, both provide the actual query, and a description of the information need that was behind the query.
-    
+ Query1: wet massa energie
+ Information need: Op zoek naar einstein en deze wet.
 
-    Give a small set of clear guidelines for judging the results, and let your judges follow these guidelines.
-    
+ kappa_score = 0.80
+ Precision_judge1 = 0.70
+ Precision_judge2 = 0.77
 
-    It is far more interesting to have difficult queries (both for the search engine and for the judges) than to have queries on which all ten retrieved documents are relevant.
-    So, try to create a good list of information needs.
+ Query2: Kunst groep Karel Appel
+ INformation need: Op zoek naar de cobra groep.
 
-</li>
+ kappa_score = 1
+ Precision_judge1 = 0.88
+ Precision_judge2 = 0.88
+
+ Query3: donald geluk
+ Information need: Op zoek naar geluksvogel in de donald duck verhalen (guus geluk).
+
+ kappa_score = 0.2
+ Precision_judge1 = 0.67
+ Precision_judge2 = 0.65
+
+ Query4: columbus schip
+ Information need: Op zoek naar Columbus en de schepen waar hij op gevaren heeft.
+
+ kappa_score = 0.39
+ Precision_judge1 = 0.85
+ Precision_judge2 = 0.80
+
+ Query5: nederlandse clubs
+ Information neec: Op zoek naar nederlandse voetbal clubs.
+
+ kappa_score = 0.73
+ Precision_judge1 = 0.72
+ Precision_judge2 = 0.57
+
+Also plot the P@10 (for both judges) for each query, showing differences in hard and easy queries.
+Describe clearly how you solved differences in judgments.
+
+#PLOT  
 
 Change the ranking of your system, compute the average precision at 10 using your 5 queries, compare the results to your old system, and EXPLAIN what is going on.
 
-
-The page for each point should contain, all rather briefly,
-
-1.    What you did and why you choose to do it in your special way.
-
-2.    Examples of what works, and what does not work (very well).
-
-3.    An evaluation of the quality of your work in 3-4 sentences.
-    </ol></li>
-
-4.    Clickable links to a live working demo are highly appreciated.
-    </ul>
+[Back to Homepage](https://github.com/Roas/elasticSearchApp/wiki)
