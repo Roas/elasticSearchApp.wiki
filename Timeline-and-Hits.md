@@ -16,4 +16,6 @@ We did not use a very special way of doing this part of the exercise. We already
 
 [[images/kattrap.png]]
 
+Many hits with a long query, which is to be expected with a 'should' statement which accounts for either x OR y OR z.. etc. Especially since there is a stopword 'de' in the query there are instantly thousands of articles being 'relevant' to the query. (This is done with the small database, of course with the larger database there would probably have been over a million hits). ElasticSearch does not take long to find the results (well below a second). 
+
 [Back to Homepage](https://github.com/Roas/elasticSearchApp/wiki)
