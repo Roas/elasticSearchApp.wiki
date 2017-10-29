@@ -23,9 +23,18 @@ The example is shown below:
 [[images/facetsearch.png]]
 
 **However** we managed to get the facetedsearch working! Only just with a small amount of categories, namely: 
-LIST OF CATEGORIES
 
-This allowed us to search within the retrieved results of a given query to files listed in the particular categories. 
-PICTURE
+**Land**  
+**Dier**  
+**Sport**  
+**Televisie**  
+**Internet**  
+**Muziek**  
+**Beroep**  
+**Geneeskunde**  
+**Economie**  
+**Politiek**  
+
+This allowed us to search within the retrieved results of a given query to files listed in the particular categories. However, as many topics do not have a reference to a category, there are only a few hits after selecting a facet and the small database does not even have enough data to have any results that are left after facetedsearch. Many are still classified in too specific categories and are therefore not retrieved. 
 
 [Back to Homepage](https://github.com/Roas/elasticSearchApp/wiki)
