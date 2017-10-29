@@ -46,9 +46,8 @@ Scores:
  Precision_judge2 = 0.57
 
 Also plot the P@10 (for both judges) for each query, showing differences in hard and easy queries.
-Describe clearly how you solved differences in judgments.
 
-#PLOT  
+[[images/plot.png]]
 
 Change the ranking of your system, compute the average precision at 10 using your 5 queries, compare the results to your old system, and EXPLAIN what is going on.
 
