@@ -17,35 +17,35 @@ Scores:
  Precision_judge1 = **0.70**  
  Precision_judge2 = **0.77**  
 
- Query2: Kunst groep Karel Appel  
+ **Query2: Kunst groep Karel Appel  **
  Information need: Op zoek naar de cobra groep.  
 
  kappa_score = **1**  
  Precision_judge1 = **0.88**  
  Precision_judge2 = **0.88**  
 
- Query3: donald geluk  
+** Query3: donald geluk  **
  Information need: Op zoek naar geluksvogel in de donald duck verhalen (guus geluk).  
 
  kappa_score = **0.2**  
  Precision_judge1 = **0.67**  
  Precision_judge2 = **0.65**  
 
- Query4: columbus schip  
+** Query4: columbus schip  **
  Information need: Op zoek naar Columbus en de schepen waar hij op gevaren heeft.  
 
  kappa_score = **0.39**  
  Precision_judge1 = **0.85**  
  Precision_judge2 = **0.80**  
 
- Query5: nederlandse clubs  
+** Query5: nederlandse clubs  **
  Information neec: Op zoek naar nederlandse voetbal clubs.  
 
  kappa_score = **0.73**  
  Precision_judge1 = **0.72**  
  Precision_judge2 = **0.57**  
 
-Also plot the P@10 (for both judges) for each query, showing differences in hard and easy queries.
+Also plot the **P@10** (for both judges) for each query, showing differences in hard and easy queries.
 
 [[images/plot.png]]
 
