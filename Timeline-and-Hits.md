@@ -4,8 +4,16 @@ We did not use a very special way of doing this part of the exercise. We already
 
 **3 examples to show how it worked.** 
 
-**A common word:** man  
-**A rare word:** bedilzucht (see link to [rare words](https://linguistnaomileclercq.wordpress.com/category/mooie-enof-zeldzame-woorden/))   
+**A common word:** mens
+
+[[images/mens.png]]
+  
+**A rare word:** sapiens 
+
+[[images/sapiens.png]]
+
 **A long query:** De kat krabt de krullen van de trap  
+
+[[images/kattrap.png]]
 
 [Back to Homepage](https://github.com/Roas/elasticSearchApp/wiki)
